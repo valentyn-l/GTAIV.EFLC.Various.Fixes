@@ -352,7 +352,7 @@ Dukes
 - Fixed stretched UV for the bowl on the restaurant roof in Cerveza Heights.
 - Fixed many fences and mesh wrong materials in Francis International Airport.
 - Removed several broken mast LODs in FIA.
-- Fixed severa floating wall lights in FIA.
+- Fixed several floating wall lights in FIA.
 - Fixed closed club broken normals in Cerveza Heights.
 - Fixed many broken normals on Dukes Bay Bridge.
 - Restored missing billboard in East Island City.
@@ -375,7 +375,7 @@ Bohan
 - Fixed various jetties broken normals in Bohan.
 - Fixed East Borough Bridge tollbooth invisible speed limit sign and flipped UV, light wrong shader, adding light sources for them and improved top texture quality.
 - Fixed Steive's garage broken normals.
-- Fixed many shop gril wrong shader.
+- Fixed many shop grill wrong shader.
 - Fixed wrong wall redwood advertisement shader in Chase Point.
 - Removed duplicate railing on Burger Shot in South Bohan.
 - Fixed train station map broken normals in San Quentin Ave. station.
@@ -588,7 +588,7 @@ TLAD
 - Restored missing glass for cutscene steam room door.
 
 TBoGT
-- Fixed two ECola billboards wrong UV mapping at night in Star Junction.
+- Fixed two ECola billboard LODs wrong UV mapping at night in Star Junction.
 - Fixed missing rubbish textures in Acter.
 - Fixed PC tree model blocked a shot in Going Deep mission cutscene.
 - Removed untextured piano in Yusef's apartment (textures unrecoverable).
