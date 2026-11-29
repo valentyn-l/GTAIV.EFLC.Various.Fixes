@@ -189,6 +189,7 @@ Misc
 - Restored three pictures in Homebrew Cafe that were hidden behind the wall.
 - Fixed curtains and window frames displaying only from one side in Irish Bar.
 - Fixed cj_rub_pile_3 broken normals (prop with bunch of boxes).
+- Fixed street LOD issue with 69th Street Diner in Hove Beach (when door is open).
 
 Pedestrians
 - Fixed F_Y_Tourist wrong hair shader.
@@ -307,6 +308,37 @@ Broker
 - Fixed several building LODs broken normals in BOABO.
 - Fixed bollard and two warning signs that were hidden inside sugar factory in BOABO.
 - Fixed several lights under Algonquin-Dukes expressway near the bus depot using wrong textures, also fixed two lights stuck in the expressway inside.
+- Removed Roman cab depot office redundant fake door so the proper office door can be seen.
+- Fixed Roman cab depot window frame wrong material.
+- Fixed one building's some half-open windows back-face culling issue in Hove Beach.
+- Fixed bunch of issues in Firefly Project funland:
+ - Fixed broken normals for one "plummet" amusement ride.
+ - Fixed missing part and wrong texture for cibreak3_ks_01.
+ - Fixed spider amusement ride some broken normals.
+ - Fixed floating "Duck My Sick" amusement ride.
+ - Fixed some construction beams broken normals and back-face culling issue.
+ - Fixed bike amusement ride wrong texture, canopy height and removed edge line.
+ - Removed one broken bike amusement ride LOD.
+ - Fixed wrong pub LOD texture.
+ - Fixed stretched UVs on the top of Fun Rides.
+ - Fixed Liberty Eye sign won't cast dynamic shadow.
+ - Fixed some coin-operated rides back-face culling issues.
+ - Fixed normals and backface issue for the metal step behind sugar chomps.
+ - Improved some roof texture quality.
+ - Fixed one wrong fence material.
+- Fixed some shop emissive signs z-shift issue in Hove Beach.
+- Fixed Perestroika sign support using wrong texture.
+- Fixed several too reflective building walls near Perestroika.
+- Cleanup beta og_bs3blk08 hole, some broken normals and stretched UVs, added some higher resolution PC textures.
+- Fixed East Hook pier lights wrong light source position, one light stuck in the jetty, and removed one light since it's being blocked by Platypus completely.
+- Fixed bunch of broken normals on Broker Bridge.
+- Fixed outlook TW@ broken normals.
+- Fixed Beechwood City Burger Shot broken normals.
+- Fixed some broken normals for random buildings of Beechwood City and Schottler.
+- Fixed some highway sign LODs wrong texture.
+- Fixed wrong rock LOD texture in the beach of Firefly Island.
+- Removed some weed floating lines in Hove Beach.
+- Fixed crane wrong light sources position in East Hook.
 
 Dukes
 - Fixed various light meshes are only visible from one side in some houses of Meadow Hills.
@@ -318,6 +350,15 @@ Dukes
 - Restored missing light sources for some rail lights in Meadows Park and East Island City.
 - Cleanup several wrong shop sign UV mapping in Cerveza Heights.
 - Fixed stretched UV for the bowl on the restaurant roof in Cerveza Heights.
+- Fixed many fences and mesh wrong materials in Francis International Airport.
+- Removed several broken mast LODs in FIA.
+- Fixed severa floating wall lights in FIA.
+- Fixed closed club broken normals in Cerveza Heights.
+- Fixed many broken normals on Dukes Bay Bridge.
+- Restored missing billboard in East Island City.
+- Fixed tower top meshes back-face culling issue in Meadows Park.
+- Fixed McReary's house LOD broken normals.
+- Changed McReary's house back door texture to match actual door in house interior.
 
 Bohan
 - Fixed holes in a building from Northern Gardens.
@@ -332,9 +373,20 @@ Bohan
 - Fixed missing rail track reflection in Chase Point.
 - Fixed various issues for roofs of several buildings in South Bohan, like floating meshes, flickering edges and wrong wall texture.
 - Fixed various jetties broken normals in Bohan.
+- Fixed East Borough Bridge tollbooth invisible speed limit sign and flipped UV, light wrong shader, adding light sources for them and improved top texture quality.
+- Fixed Steive's garage broken normals.
+- Fixed many shop gril wrong shader.
+- Fixed wrong wall redwood advertisement shader in Chase Point.
+- Removed duplicate railing on Burger Shot in South Bohan.
+- Fixed train station map broken normals in San Quentin Ave. station.
+- Fixed random buildings and shops broken normals on many places.
+- Fixed some highway signs backside broken normals.
+- Fixed many LODs broken normals.
 
 Charge Island
 - Fixed various issues for the tanker, like missing geometry, wrong railing texture, and cleanup some broken normals and stretched UVs.
+- Fixed some signs broken normals in the boatyard.
+- Fixed very intense reflections of the Charge Island sign.
 
 Algonquin
 - Added light source for lamppost in Northwood Heights Bridge.
@@ -360,11 +412,33 @@ Algonquin
 - Fixed too dark vertex shading of the road in front of Bahama Mamas club.
 - Removed two floating emissive windows on the parking lot in Middle Park West.
 - Fixed a building wall broken normals in Star Junction.
-- Fixed some broken normals on the buildings in Colony Island.
-- Fixed some walls and pipes very strong reflection on warehouse in Colony Island.
 - Fixed Playboy apartment building wall broken normals.
 - Fixed broken normals for building next to Majestic Hotel.
 - Fixed missing geometry on BRAVLS building in Star Junction.
+- Fixed Cossieur's bar sign broken normals.
+- Fixed some billboards and supports broken normals in Star Junction.
+- Fixed many jetties broken normals.
+- Fixed random grass wrong shader.
+- Fixed broken normals on several buildings in Castle Garden City.
+- Fixed Suffolk police station broken normals.
+- Fixed Star Junction "City Tophats" and "City Copy&Print" shopfront broken normals.
+- Fixed METV building top broken normals.
+- Fixed one building roof broken normals in Star Junction.
+- Fixed Liberty Sports Network detail and canopy broken normals in Star Junction.
+- Fixed broken tank and trailers LOD normals in Purgatory.
+- Fixed two billboards backside very poor UV mapping in Purgatory and Fishmarket North.
+- Fixed some holes in the top of several buildings in The Meat Quarter.
+- Changed Bahama Mama club billboard LOD texture to TBoGT's one.
+- Fixed Holland hospital center canopy broken normals.
+- Restored more PC resolution textures for some models from manhatxr.img.
+- Fixed one graffiti hidden behind wall on Projects in Presidents City.
+- Fixed broken normals on Algonquin Bridge.
+- Fixed some models use lod textures wrongly in Hatton Gardens.
+
+Colony Island
+- Fixed some broken normals on some buildings.
+- Fixed many very intense reflections models.
+- Fixed step grate wrong shader and back-culling issue.
 
 Alderney
 - Restored missing Pill Pharm sign textures from Xbox 360.
@@ -378,6 +452,18 @@ Alderney
 - Fixed broken normals on warehouse in Acter.
 - Fixed a rock dark vertex shading in Happiness Island.
 - Cleanup Booth Tunnel wall some geometry with stretched UV.
+- Fixed Leroy's barber shop too reflective wall in LeftWood.
+- Fixed highway sign supports broken normals and wrong bulb shader.
+- Fixed stretched UVs on one building in Berchem.
+- Improved random buildings roof texture quality.
+- Fixed wrong ship mast texture in Normandy.
+- Cleaned up some broken normals on projects in Tudor.
+- Fixed wrong fence material in the basketball field of Tudor.
+- Removed very intense reflections of some rocks in the coast of Berchem and Acter (This issue is especially noticeable in TBoGT).
+- Fixed some transmission tower bases broken normals.
+- Fixed many broken normals in Alderney State Correctional Facility.
+- Fixed sunken ship LOD broken normals in Acter Industrial Park.
+- Fixed many broken normals for various models from Tudor and Acter Industrial Park.
 
 Interiors
 - Fixed missing lamp texture in Alderney safehouse.
@@ -393,9 +479,19 @@ Interiors
 - Fixed "stop" sign hidden inside the counter in police station (can be seen in Final Interview cutscene).
 - Fixed missing light bulb textures in Dwayne's apartment.
 - Adjusted a railing length in the Majestic Hotel top so it won't clip into the glass.
+- Fixed ceiling fan back-face culling issue in the Liberty Bank.
+- Fixed some broken normals in Cluckin' Bell.
+- Fixed broken pipe normals in Colony Island waste management plant.
+- Fixed Hove Beach safehouse wrong LOD texture.
+- Fixed some broken normals in McReary's house.
+- Fixed broken normals in Comrades Bar.
+- Fixed several photo frames broken normals in Westminster police station.
 
 Pedestrians
 - Fixed M_M_Fatcop_01 broken mirror reflection.
+- Fixed M_M_Fatcop_01 badge position.
+- Fixed M_Y_FF_Cluck_R watch and bracelet position.
+- Fixed M_Y_Pjersey_01 hat wrong normal map, and also added the hat texture which being used as normal map wrongly as an extra variation.
 - Fixed cashier coordinates in the laundry from East Island City.
 - Fixed peds wall-leaning scenario coordinates in BOABO (In vanilla sometimes they spawn on the top of the wall but sometimes not, but anyway now it should be fixed).
 
@@ -437,6 +533,8 @@ Props Placement Fixes
 - Fixed some floating public phones in Star Junction.
 - Fixed a floating tree in Berchem.
 - Added TBoGT Acter Industrial Park floating bush fix to IV and TLAD.
+- Fixed some lights positions on LC24 tower in East Island City.
+- Fixed two air conditioners height in The Meat Quarter.
 
 Misc
 - Updated various cutscene props, TBoGT interiors and props texture resolution to PC quality.
@@ -457,8 +555,28 @@ Misc
 - Fixed barrier bulb back-face culling issue.
 - Fixed some cranes broken normals.
 - Fixed one chimney broken normals and wrong UV mapping on the top.
-- Fixed one bus stop light wrong material.
 - Fixed credit card signs back-face culling issue on some glass doors.
+- Fixed some railway supports broken normals.
+- Restored missing light sources for many highway signs, and fixed some light sources wrong rotation or position.
+- Fixed bunch of highway sign bulbs shader too low emissive multiplier that makes them look very dark.
+- Fixed security cam too dark vertex shading and broken normals.
+- Fixed police booth glass vertex shading.
+- Fixed wrong bulb texture for busstop with Russian and burger shot ads.
+- Fixed missing bulb collision for busstop with ZIT and burger shot ads.
+- Fixed cutscene Westminster police station door broken normals.
+- Fixed some containers broken normals.
+- Fixed various newspaper dispenser glass wrong shader and back-face culling issue.
+- Fixed ec_hbr_bench_2 grate UV.
+- Fixed mooring wrong shader from some fences which being used in Castle Gardens.
+- Fixed cj_wall_billbrd_1 billboard wrong UV mapping.
+- Fixed dartboard broken normals.
+
+Beta Leftover Fixes
+- Cleanup dark vertex shading on the building walls near RON station in The Meat Quarter.
+
+Beta Content
+- Restored beta awn1_04_ks_01 canopy texture in Hove Beach.
+- Restored beta GL&S building interior collision since it has proper floor collision material and final not.
 
 TLAD
 - Fixed Ashley apartment lamp dark vertex shading.
@@ -466,6 +584,8 @@ TLAD
 - Fixed missing rubbish textures in Acter.
 - Fixed IG_Pgirl_01 wrong necklace shader, also fixed issue where some parts of the hairstyle displaying incorrectly.
 - Added some higher resolution textures found in other peds assets for TLAD/TBoGT cops.
+- Fixed Lost clubhouse door broken normals.
+- Restored missing glass for cutscene steam room door.
 
 TBoGT
 - Fixed two ECola billboards wrong UV mapping at night in Star Junction.
@@ -480,6 +600,8 @@ TBoGT
 - Fixed METV building roof helipad collision so the helicopter spawns in there won't stuck under the helipad.
 - Updated TBoGT cop textures to higher resolution version from TLAD.
 - Added some higher resolution textures found in other peds assets for TLAD/TBoGT cops.
+- Fixed agent card broken normals in intro cutscene.
+- Fixed Rotterdam Tower sign support broken normals and UVs.
 
 ### Fixes and improvements by [Ash_735](https://gtaforums.com/profile/129346-ash_735/)
 - Restored higher-resolution textures from IV PC across TLAD/TBOGT (all TBoGT map textures are now in PC quality, which is why the update is 500 MB larger—but it's definitely worth it).
@@ -497,6 +619,7 @@ TBoGT
 - Fixed an illogical photo under a table in Ashley's apartment.
 - Fixed cutscene cookhead wrong specular texture, and added more accurate and high-quality textures.
 - Updated F_Y_Pgirl_01 uppr texture with higher resolution one.
+- Improved pavement normal map quality in BOABO.
 
 ### Fixes by [brokensymmetry](https://gtaforums.com/profile/1187609-brokensymmetry/)
 - Fixed stretched fence on the Algonquin pedestrian bridge.
@@ -590,6 +713,12 @@ TBoGT
 
 ### Improvements by [Pingwinek](https://gtaforums.com/profile/1360054-pingwinek/)
 - Replaced cutscene sofa texture in Roman’s cab depot office with the one from the in-game interior.
+
+### Fixes by [quarterstogo2](https://www.nexusmods.com/profile/quarterstogo2?gameId=253)
+- Added TLAD Francis International Airport and Alderney(mainly in Acter Industrial Park) misaligned LODs fixes for IV and TBoGT.
+- Added TLAD Governor Greg Johnson Projects and Westminster Towers LOD fixes for IV and TBoGT.
+- Fixed EFLC wrong tree models in North Tudor Medical Center's parking lot.
+- Changed many tree models to match LODs in TBoGT northern Broker.
 
 ### Fixes and improvements by [RecklessGlue540](https://gtaforums.com/profile/1326547-recklessglue540/)
 - Added dynamic omni lights in the Schottler tunnel.
