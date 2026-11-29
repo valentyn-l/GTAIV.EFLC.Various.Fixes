@@ -312,20 +312,20 @@ Broker
 - Fixed Roman cab depot window frame wrong material.
 - Fixed one building's some half-open windows back-face culling issue in Hove Beach.
 - Fixed bunch of issues in Firefly Project funland:
- - Fixed broken normals for one "plummet" amusement ride.
- - Fixed missing part and wrong texture for cibreak3_ks_01.
- - Fixed spider amusement ride some broken normals.
- - Fixed floating "Duck My Sick" amusement ride.
- - Fixed some construction beams broken normals and back-face culling issue.
- - Fixed bike amusement ride wrong texture, canopy height and removed edge line.
- - Removed one broken bike amusement ride LOD.
- - Fixed wrong pub LOD texture.
- - Fixed stretched UVs on the top of Fun Rides.
- - Fixed Liberty Eye sign won't cast dynamic shadow.
- - Fixed some coin-operated rides back-face culling issues.
- - Fixed normals and backface issue for the metal step behind sugar chomps.
- - Improved some roof texture quality.
- - Fixed one wrong fence material.
+  - Fixed broken normals for one "plummet" amusement ride.
+  - Fixed missing part and wrong texture for cibreak3_ks_01.
+  - Fixed spider amusement ride some broken normals.
+  - Fixed floating "Duck My Sick" amusement ride.
+  - Fixed some construction beams broken normals and back-face culling issue.
+  - Fixed bike amusement ride wrong texture, canopy height and removed edge line.
+  - Removed one broken bike amusement ride LOD.
+  - Fixed wrong pub LOD texture.
+  - Fixed stretched UVs on the top of Fun Rides.
+  - Fixed Liberty Eye sign won't cast dynamic shadow.
+  - Fixed some coin-operated rides back-face culling issues.
+  - Fixed normals and backface issue for the metal step behind sugar chomps.
+  - Improved some roof texture quality.
+  - Fixed one wrong fence material.
 - Fixed some shop emissive signs z-shift issue in Hove Beach.
 - Fixed Perestroika sign support using wrong texture.
 - Fixed several too reflective building walls near Perestroika.
@@ -676,7 +676,7 @@ TBoGT
 - Replaced several instances of lower-resolution ec_hbr_trucktyre textures with diffuse, normal, and specular maps from ec_trailer models from *Max Payne 3*.
 - Fixed liberty_island_door03_s glass material from Xbox 360.
 - Improved Goldberg picture quality in GL&S building.
-- Higher resolution exit sign texture from Max Payne 3.
+- Higher resolution exit sign texture from *Max Payne 3*.
 
 ### Fixes and improvements by [MikhailRock](https://gtaforums.com/profile/1289695-isaac_clarke/)
 - Fixed gap between the fence and road in Algonquin.
